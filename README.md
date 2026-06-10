@@ -2,7 +2,7 @@
 
 ## Overview
 
-The **FitTrackSuite** consists of two Android applications designed to help users manage their fitness and nutrition goals —  
+The **FitTrackSuite** consists of two Android applications designed to help users manage their fitness and nutrition goals - 
 tracking workouts and monitoring daily protein intake.
 
 Both apps share a common library that manages the base activities and core Jetpack Compose UI setups,  
@@ -17,6 +17,7 @@ ensuring a consistent structural foundation while allowing for custom, premium v
 Helps users stay consistent with their training.  
 With a vibrant and modern interface, users can quickly log each workout session and visually track the total number of workouts they've completed.
 
+<img width="357" height="752" alt="image" src="https://github.com/user-attachments/assets/1b8aa343-4ab5-4bd3-9ac7-d9862b55d73b" />
 
 ---
 
@@ -25,6 +26,7 @@ With a vibrant and modern interface, users can quickly log each workout session 
 Supports users in hitting their daily macronutrient goals.  
 The app features a custom amount input and a visual circular progress indicator that tracks protein consumption towards a daily goal of 150g.
 
+<img width="371" height="752" alt="image" src="https://github.com/user-attachments/assets/efef908b-b122-40eb-91cd-788ffb61b2b0" />
 
 ---
 
